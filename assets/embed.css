@@ -1,0 +1,38 @@
+/**
+ * The embed's styles, shipped with the plugin so no CSS from elsewhere is
+ * printed on the site. Mirrors For Your Show's own embed styles. Colours come
+ * from custom properties, which a company's page theme can set on .fys-embed.
+ */
+.fys-embed { --fys-text:#1f2937; --fys-muted:#6b7280; --fys-bg:transparent; --fys-card:#ffffff; --fys-border:#e5e7eb;
+    --fys-brand:var(--color-brand,#7c2d12); --fys-accent:var(--color-accent,#f59e0b);
+    font-family:var(--font-sans,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif); color:var(--fys-text); background:var(--fys-bg);
+    font-size:15px; line-height:1.45; }
+.fys-embed[data-theme="dark"] { --fys-text:#f3f4f6; --fys-muted:#9ca3af; --fys-card:#1f2937; --fys-border:#374151; --fys-link:var(--color-accent,#fbbf24); }
+@media (prefers-color-scheme: dark) { .fys-embed[data-theme="auto"] { --fys-text:#f3f4f6; --fys-muted:#9ca3af; --fys-card:#1f2937; --fys-border:#374151; --fys-link:var(--color-accent,#fbbf24); } }
+.fys-embed *, .fys-embed *::before, .fys-embed *::after { box-sizing:border-box; }
+.fys-embed h2 { font-family:var(--theme-font-heading,inherit); font-size:1.15em; margin:1.25em 0 .6em; }
+.fys-embed h2:first-child { margin-top:0; }
+.fys-embed h3 { font-size:1em; margin:0 0 .25em; }
+.fys-embed a { color:var(--fys-link,var(--fys-brand)); }
+.fys-embed ul { list-style:none; margin:0; padding:0; display:grid; gap:.75em; }
+.fys-embed[data-layout="grid"] ul.fys-shows { grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); }
+.fys-embed li { background:var(--fys-card); border:1px solid var(--fys-border); border-radius:10px; padding:.85em; display:flex; gap:.85em; }
+.fys-embed[data-layout="grid"] ul.fys-shows li { flex-direction:column; }
+.fys-embed[data-layout="compact"] li { padding:.55em .75em; }
+.fys-embed[data-layout="compact"] .fys-poster { display:none; }
+.fys-embed .fys-poster { width:96px; flex:none; aspect-ratio:2/3; object-fit:cover; border-radius:6px; background:var(--fys-border); }
+.fys-embed[data-layout="grid"] .fys-poster { width:100%; aspect-ratio:3/2; }
+.fys-embed .fys-meta { color:var(--fys-muted); font-size:.9em; margin:0 0 .2em; }
+.fys-embed .fys-actions { margin-top:.5em; display:flex; flex-wrap:wrap; gap:.5em; }
+.fys-embed .fys-button { display:inline-block; padding:.4em .85em; border-radius:999px; background:var(--fys-brand); color:#fff; text-decoration:none; font-weight:600; font-size:.9em; }
+.fys-embed .fys-link { font-size:.9em; }
+.fys-embed .fys-empty { color:var(--fys-muted); }
+.fys-embed .fys-badge { margin-top:1em; font-size:.8em; color:var(--fys-muted); }
+.fys-embed .fys-badge a { color:inherit; }
+.fys-embed .fys-filters p { margin:0 0 .6em; }
+.fys-embed .fys-chips { display:flex; flex-wrap:wrap; gap:.4em; }
+.fys-embed .fys-chips a { padding:.25em .7em; border:1px solid var(--fys-border); border-radius:999px; text-decoration:none; font-size:.85em; }
+.fys-embed .fys-chips a[aria-current="true"] { background:var(--fys-brand); border-color:var(--fys-brand); color:#fff; }
+.fys-embed .fys-filters select { font:inherit; padding:.3em .5em; border:1px solid var(--fys-border); border-radius:6px; background:var(--fys-card); color:var(--fys-text); }
+.fys-embed .fys-pages { margin-top:1em; display:flex; flex-wrap:wrap; gap:1em; color:var(--fys-muted); font-size:.9em; }
+.fys-embed .fys-logo { width:56px; height:56px; flex:none; object-fit:cover; border-radius:8px; background:var(--fys-border); }

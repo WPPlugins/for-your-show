@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "foryourshow/embed",
+	"title": "For Your Show",
+	"category": "widgets",
+	"icon": "tickets-alt",
+	"description": "Your shows, auditions and opportunities from For Your Show. Updates automatically.",
+	"keywords": [ "shows", "theatre", "auditions", "tickets", "volunteer" ],
+	"textdomain": "for-your-show",
+	"attributes": {
+		"key": { "type": "string", "default": "" },
+		"sections": { "type": "array", "items": { "type": "string" }, "default": [ "shows" ] },
+		"limit": { "type": "number", "default": 6 },
+		"category": { "type": "array", "items": { "type": "string" }, "default": [] },
+		"layout": { "type": "string", "default": "list" },
+		"theme": { "type": "string", "default": "light" }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "file:./index.js",
+	"style": "foryourshow-embed"
+}
